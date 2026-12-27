@@ -3,13 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lelit Elizabeth Care App</title>
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-title" content="Lelit Care">
-    <meta name="theme-color" content="#c9713b">
-    <!-- Embedded SVG Icon: Lelit Espresso Machine + Wrench -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232e2119'/%3E%3Cstop offset='100%25' stop-color='%2316100c'/%3E%3C/linearGradient%3E%3ClinearGradient id='cu' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23e8a06d'/%3E%3Cstop offset='100%25' stop-color='%23b56231'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='url(%23bg)' stroke='url(%23cu)' stroke-width='6'/%3E%3Crect x='42' y='44' width='80' height='46' rx='6' fill='url(%23cu)'/%3E%3Crect x='48' y='90' width='68' height='42' fill='%23b8b0a8'/%3E%3Crect x='42' y='132' width='80' height='12' rx='3' fill='url(%23cu)'/%3E%3Ccircle cx='54' cy='58' r='4' fill='%23241912'/%3E%3Ccircle cx='54' cy='72' r='4' fill='%23241912'/%3E%3Ccircle cx='106' cy='58' r='7' fill='%23241912' stroke='%23e8a06d' stroke-width='2'/%3E%3Crect x='74' y='90' width='16' height='12' rx='2' fill='%233d332c'/%3E%3Cline x1='74' y1='98' x2='54' y2='112' stroke='%2359331e' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M138 78a14 14 0 0 0-16 18l-20 28a10 10 0 0 0 12 12l20-28a14 14 0 0 0 12-22l-8 8-6-6 6-10z' fill='url(%23cu)' stroke='%231f140d' stroke-width='2'/%3E%3C/svg%3E">
-    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232e2119'/%3E%3Cstop offset='100%25' stop-color='%2316100c'/%3E%3C/linearGradient%3E%3ClinearGradient id='cu' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23e8a06d'/%3E%3Cstop offset='100%25' stop-color='%23b56231'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='url(%23bg)' stroke='url(%23cu)' stroke-width='6'/%3E%3Crect x='42' y='44' width='80' height='46' rx='6' fill='url(%23cu)'/%3E%3Crect x='48' y='90' width='68' height='42' fill='%23b8b0a8'/%3E%3Crect x='42' y='132' width='80' height='12' rx='3' fill='url(%23cu)'/%3E%3Ccircle cx='54' cy='58' r='4' fill='%23241912'/%3E%3Ccircle cx='54' cy='72' r='4' fill='%23241912'/%3E%3Ccircle cx='106' cy='58' r='7' fill='%23241912' stroke='%23e8a06d' stroke-width='2'/%3E%3Crect x='74' y='90' width='16' height='12' rx='2' fill='%233d332c'/%3E%3Cline x1='74' y1='98' x2='54' y2='112' stroke='%2359331e' stroke-width='6' stroke-linecap='round'/%3E%3Cpath d='M138 78a14 14 0 0 0-16 18l-20 28a10 10 0 0 0 12 12l20-28a14 14 0 0 0 12-22l-8 8-6-6 6-10z' fill='url(%23cu)' stroke='%231f140d' stroke-width='2'/%3E%3C/svg%3E">
+    <title>Coffee Machine Care App v1.3 — Lelit Elizabeth</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -116,6 +110,7 @@
     </style>
 </head>
 <body class="min-h-screen flex flex-col md:flex-row">
+
     <!-- Desktop Sidebar -->
     <aside class="hidden md:flex md:flex-col md:w-64 bg-espresso-900 border-r border-espresso-700/60 shrink-0 sticky top-0 h-screen">
         <div class="p-5 border-b border-espresso-700/60 flex items-center gap-3">
@@ -123,8 +118,8 @@
                 <i data-lucide="coffee" class="w-5 h-5 text-white"></i>
             </div>
             <div>
-                <h1 class="font-bold text-white text-sm leading-tight">Lelit Elizabeth</h1>
-                <p class="text-[11px] text-espresso-400">PL92T • Maintenance</p>
+                <h1 class="font-bold text-white text-sm leading-tight">Coffee Machine Care App</h1>
+                <p class="text-[11px] text-espresso-400">v1.3 • Lelit Elizabeth PL92T</p>
             </div>
         </div>
 
@@ -174,27 +169,27 @@
     <!-- Main Content Area -->
     <div class="flex-1 flex flex-col min-w-0 pb-20 md:pb-6">
         <!-- Mobile Header -->
-        <header class="md:hidden sticky top-0 z-30 bg-espresso-900/95 backdrop-blur border-b border-espresso-700/60 px-4 py-3 flex items-center justify-between">
-            <div class="flex items-center gap-2.5">
-                <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-copper-500 to-copper-600 flex items-center justify-center">
+        <header class="md:hidden sticky top-0 z-30 bg-espresso-900/95 backdrop-blur border-b border-espresso-700/60 px-3 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0 flex-1">
+                <div class="w-8 h-8 shrink-0 rounded-lg bg-gradient-to-br from-copper-500 to-copper-600 flex items-center justify-center">
                     <i data-lucide="coffee" class="w-4 h-4 text-white"></i>
                 </div>
-                <div>
-                    <h1 class="font-bold text-white text-sm leading-tight">Lelit Elizabeth</h1>
-                    <p class="text-[10px] text-espresso-400">PL92T Tracker</p>
+                <div class="min-w-0">
+                    <h1 class="font-bold text-white text-[13px] leading-tight">Coffee Machine Care App</h1>
+                    <p class="text-[10px] text-espresso-400">v1.3 • PL92T Tracker</p>
                 </div>
             </div>
-            <div class="flex items-center gap-2">
-                <button id="btn-theme" title="Toggle Light/Dark Theme" class="p-2 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-300 border border-espresso-700 transition-colors">
+            <div class="flex items-center gap-1 shrink-0">
+                <button id="btn-theme" title="Toggle Light/Dark Theme" class="p-1.5 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-300 border border-espresso-700 transition-colors">
                     <i data-lucide="sun" class="w-4 h-4 theme-icon"></i>
                 </button>
-                <button data-page="agent" title="Gemini Agent" class="p-2 rounded-xl bg-copper-500/15 hover:bg-copper-500/25 text-copper-400 border border-copper-500/30 transition-colors">
+                <button data-page="agent" title="Gemini Agent" class="p-1.5 rounded-xl bg-copper-500/15 hover:bg-copper-500/25 text-copper-400 border border-copper-500/30 transition-colors">
                     <i data-lucide="sparkles" class="w-4 h-4"></i>
                 </button>
-                <button id="btn-export" title="Export JSON" class="p-2 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-300 border border-espresso-700 transition-colors">
+                <button id="btn-export" title="Export JSON" class="p-1.5 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-300 border border-espresso-700 transition-colors">
                     <i data-lucide="download" class="w-4 h-4"></i>
                 </button>
-                <button id="btn-settings" title="Settings" class="p-2 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-300 border border-espresso-700 transition-colors">
+                <button id="btn-settings" title="Settings" class="p-1.5 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-300 border border-espresso-700 transition-colors">
                     <i data-lucide="settings" class="w-4 h-4"></i>
                 </button>
             </div>
@@ -219,15 +214,13 @@
             <section id="page-home" class="page-section space-y-5 fade-in">
                 <div class="bg-gradient-to-br from-espresso-800 to-espresso-900 border border-espresso-700/80 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-xl">
                     <div>
-                        <div class="text-xs font-medium text-copper-400 uppercase tracking-wider">Machine Status</div>
+                        <div class="text-xs font-medium text-copper-400 uppercase tracking-wider">Shots Pulled Today</div>
                         <div class="flex items-baseline gap-2 mt-1">
-                            <span id="stat-total-shots" class="text-4xl font-bold text-white tabular-nums">0</span>
-                            <span class="text-sm text-espresso-400">total shots pulled</span>
+                            <span id="stat-today-shots" class="text-4xl font-bold text-white tabular-nums">0</span>
+                            <span class="text-sm text-espresso-400">shots today</span>
                         </div>
                         <div class="text-xs text-espresso-400 mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1">
                             <span>Started: <strong id="stat-first-op" class="text-espresso-200">2026-11-28</strong></span>
-                            <span>•</span>
-                            <span>Today: <strong id="stat-today-shots" class="text-espresso-200">0</strong></span>
                             <span>•</span>
                             <span>Pace: <strong id="stat-pace" class="text-espresso-200">2/day</strong></span>
                             <span>•</span>
@@ -241,6 +234,32 @@
                         <button id="btn-add-shot" class="px-5 h-11 rounded-xl bg-gradient-to-r from-copper-500 to-copper-600 hover:from-copper-400 hover:to-copper-500 text-white font-semibold text-sm flex items-center gap-2 shadow-lg shadow-copper-500/20 active:scale-95 transition-all">
                             <i data-lucide="plus" class="w-4 h-4"></i>
                             <span>Log Shot</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Water Tank Refill Log -->
+                <div class="bg-espresso-800 border border-espresso-700/80 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                        <div class="text-xs font-medium text-sky-400 uppercase tracking-wider flex items-center gap-1.5">
+                            <i data-lucide="droplets" class="w-3.5 h-3.5"></i>
+                            <span>Water Refill Log (Filter Usage)</span>
+                        </div>
+                        <div class="flex items-baseline gap-2 mt-1">
+                            <span id="stat-water-liters" class="text-3xl font-bold text-white tabular-nums">0.0</span>
+                            <span class="text-xs text-espresso-400">/ <span id="stat-filter-capacity">35</span>L eff. • Avg est: <strong id="stat-water-avg" class="text-sky-300">0.0L</strong></span>
+                        </div>
+                        <div class="text-[11px] text-espresso-400 mt-1">
+                            Refills logged: <strong id="stat-water-refills" class="text-espresso-200">0</strong> • Avg pace: 2.0L / 3.5d • Last refill: <strong id="stat-last-refill" class="text-espresso-200">—</strong>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button id="btn-minus-water" title="Remove 2.0L refill" class="w-10 h-10 rounded-xl bg-espresso-700 hover:bg-espresso-600 text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="minus" class="w-4 h-4"></i>
+                        </button>
+                        <button id="btn-add-water" class="px-4 h-10 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-semibold text-xs flex items-center gap-1.5 shadow-lg shadow-sky-600/20 active:scale-95 transition-all">
+                            <i data-lucide="plus" class="w-4 h-4"></i>
+                            <span>Log Refill (+2.0L)</span>
                         </button>
                     </div>
                 </div>
@@ -265,6 +284,16 @@
                         <h2 class="text-sm font-semibold text-white">Upcoming & Due Tasks</h2>
                         <button data-page="tasks" class="text-xs text-copper-400 hover:underline">View all tasks →</button>
                     </div>
+                    <!-- Friendly Reminders (non-task) -->
+                    <div id="home-reminders" class="bg-espresso-800/70 border border-espresso-700/60 rounded-2xl p-4 flex items-start gap-3">
+                        <div class="w-8 h-8 rounded-xl bg-copper-500/15 text-copper-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="droplets" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs font-semibold text-white">Reminder: Clean Drip Tray</div>
+                            <p class="text-[11px] text-espresso-400 mt-0.5">Not a tracked task—just empty and rinse the drip tray & grate every few days or when full.</p>
+                        </div>
+                    </div>
                     <div id="home-priority-tasks" class="space-y-3"></div>
                 </div>
             </section>
@@ -274,7 +303,7 @@
                 <div class="flex items-center justify-between">
                     <div>
                         <h2 class="text-lg font-bold text-white">Maintenance Tasks</h2>
-                        <p class="text-xs text-espresso-400">Calibrated for ~2 cappuccinos/day + dual water filtration.</p>
+                        <p class="text-xs text-espresso-400">Calibrated for ~2 cappuccinos/day + dual water filtration (~2.0L every 3.5d).</p>
                     </div>
                 </div>
                 <div id="tasks-list-container" class="space-y-3"></div>
@@ -388,10 +417,14 @@
                     <div class="bg-espresso-800 border border-espresso-700/60 rounded-2xl p-4 space-y-2">
                         <h3 class="font-semibold text-white text-sm">Water & Resin Filter (35L → 70L)</h3>
                         <ul class="text-xs text-espresso-300 space-y-1.5 list-disc list-inside">
-                            <li>Pre-filter tap water in your 200L Aquaphor jar before filling the tank.</li>
-                            <li>First Lelit 35L resin filter lasts ~2 months (~60 days) at 2 cappuccinos/day.</li>
-                            <li>When you mark it done once, this app automatically upgrades to the 70L (120-day) schedule.</li>
+                            <li>Pre-filter tap water in your 200L Aquaphor Mg+ jar before filling the tank.</li>
+                            <li>Avg refill pace: ~2.0L every 3.5 days (~0.57L/day).</li>
+                            <li>With pre-filtered water (180 mg/L assumption), the first Lelit 35L resin filter is set to <strong>60 days (2 months)</strong>, upgrading to <strong>70L at 120 days (4 months)</strong>.</li>
                         </ul>
+                        <div id="guides-filter-water-summary" class="mt-2 pt-2 border-t border-espresso-700/60 text-[11px] text-sky-300 flex items-center justify-between gap-2">
+                            <span>Actual: <strong id="guide-water-actual">0.0L</strong> • Avg est: <strong id="guide-water-avg">0.0L</strong></span>
+                            <span id="guide-water-share">0% of effective capacity</span>
+                        </div>
                     </div>
                     <div class="bg-espresso-800 border border-espresso-700/60 rounded-2xl p-4 space-y-2">
                         <h3 class="font-semibold text-white text-sm">Puck Screen Care</h3>
@@ -406,11 +439,49 @@
 
             <!-- PAGE: SERVICE LOG -->
             <section id="page-log" class="page-section hidden space-y-4 fade-in">
-                <div>
-                    <h2 class="text-lg font-bold text-white">Service Log</h2>
-                    <p class="text-xs text-espresso-400">History of completed maintenance tasks.</p>
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <h2 class="text-lg font-bold text-white">Service Log</h2>
+                        <p class="text-xs text-espresso-400">History of completed maintenance tasks.</p>
+                    </div>
+                    <select id="log-filter-select" class="px-3 py-2 rounded-xl bg-espresso-800 border border-espresso-700 text-xs font-medium text-white focus:outline-none focus:border-copper-500">
+                        <option value="All">All</option>
+                    </select>
                 </div>
-                <div id="log-list-container" class="space-y-2.5"></div>
+
+                <!-- Weekly, Monthly, Overall Shot Totals -->
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between gap-2 flex-wrap">
+                        <div class="text-xs font-semibold text-espresso-200">Shots Pulled So Far</div>
+                        <div id="shots-context-note" class="text-[11px] text-espresso-400">Cumulative machine counter • Used for Cafiza &amp; flush intervals</div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-3">
+                        <div class="bg-espresso-800 border border-espresso-700/60 rounded-2xl p-4">
+                            <div class="text-xs text-espresso-400">Weekly</div>
+                            <div id="stat-weekly-shots" class="text-2xl font-bold text-white mt-1 tabular-nums">0</div>
+                            <div class="text-[10px] text-espresso-500 mt-1">Last 7 days</div>
+                        </div>
+                        <div class="bg-espresso-800 border border-espresso-700/60 rounded-2xl p-4">
+                            <div class="text-xs text-espresso-400">Monthly</div>
+                            <div id="stat-monthly-shots" class="text-2xl font-bold text-white mt-1 tabular-nums">0</div>
+                            <div class="text-[10px] text-espresso-500 mt-1">Month to date</div>
+                        </div>
+                        <div class="bg-espresso-800 border border-espresso-700/60 rounded-2xl p-4">
+                            <div class="text-xs text-espresso-400">Overall</div>
+                            <div id="stat-total-shots" class="text-2xl font-bold text-copper-400 mt-1 tabular-nums">0</div>
+                            <div class="text-[10px] text-espresso-500 mt-1">Total so far</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Separator -->
+                <div class="border-t border-espresso-700/80 pt-4 space-y-2.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <h3 class="text-xs font-semibold text-espresso-200 uppercase tracking-wider">Maintenance Log</h3>
+                        <span class="text-[11px] text-espresso-400">Completed tasks history</span>
+                    </div>
+                    <div id="log-list-container" class="space-y-2.5"></div>
+                </div>
             </section>
 
             <!-- PAGE: GEMINI AGENT -->
@@ -443,24 +514,26 @@
     </div>
 
     <!-- Mobile Bottom Navigation -->
-    <nav class="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-espresso-900/95 backdrop-blur border-t border-espresso-700/60 flex items-center justify-around px-2 py-1.5">
-        <button data-page="home" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium">
-            <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
-            <span>Home</span>
-        </button>
-        <button data-page="tasks" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium">
+    <nav class="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-espresso-900/95 backdrop-blur-md border-t border-espresso-700/70 rounded-t-3xl shadow-[0_-10px_30px_rgba(0,0,0,0.45)] flex items-end justify-around px-3 pt-2 pb-2.5">
+        <button data-page="tasks" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium transition-colors">
             <i data-lucide="check-square" class="w-5 h-5"></i>
             <span>Tasks</span>
         </button>
-        <button data-page="beans" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium">
+        <button data-page="beans" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium transition-colors">
             <i data-lucide="bean" class="w-5 h-5"></i>
             <span>Beans</span>
         </button>
-        <button data-page="guides" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium">
+        <button data-page="home" class="nav-btn-mob flex flex-col items-center gap-1 -mt-5 px-2 transition-transform active:scale-95">
+            <span class="home-nav-pill w-14 h-14 rounded-full bg-gradient-to-br from-copper-400 to-copper-600 text-white flex items-center justify-center shadow-lg shadow-copper-500/35 border-4 border-espresso-950 ring-1 ring-copper-400/50 transition-all">
+                <i data-lucide="home" class="w-6 h-6"></i>
+            </span>
+            <span class="text-[10px] font-semibold leading-none">Home</span>
+        </button>
+        <button data-page="guides" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium transition-colors">
             <i data-lucide="book-open" class="w-5 h-5"></i>
             <span>Guides</span>
         </button>
-        <button data-page="log" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium">
+        <button data-page="log" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium transition-colors">
             <i data-lucide="history" class="w-5 h-5"></i>
             <span>Log</span>
         </button>
@@ -512,14 +585,145 @@
     <!-- Toast -->
     <div id="toast" class="hidden fixed bottom-24 md:bottom-6 left-1/2 -translate-x-1/2 z-50 bg-espresso-900 border border-copper-500/40 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-xl"></div>
 
+    <!-- Edit Bean Modal -->
+    <div id="edit-bean-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-espresso-800 border border-espresso-700 rounded-2xl w-full max-w-lg max-h-[90vh] flex flex-col shadow-2xl my-auto">
+            <div class="flex items-center justify-between p-5 pb-3 border-b border-espresso-700/60 shrink-0">
+                <h3 class="text-base font-bold text-white">Modify Bean</h3>
+                <button id="btn-close-edit-bean" class="p-1.5 rounded-lg hover:bg-espresso-700 text-espresso-400">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <form id="edit-bean-form" class="flex flex-col flex-1 min-h-0">
+                <div class="p-5 space-y-3 overflow-y-auto">
+                    <input id="edit-bean-id" type="hidden">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block text-xs font-medium text-espresso-300 mb-1">Roaster / Brand</label>
+                            <input id="edit-bean-roaster" type="text" required class="w-full px-3 py-2 rounded-xl bg-espresso-900 border border-espresso-700 text-sm text-white focus:outline-none focus:border-copper-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-espresso-300 mb-1">Bean Name</label>
+                            <input id="edit-bean-name" type="text" required class="w-full px-3 py-2 rounded-xl bg-espresso-900 border border-espresso-700 text-sm text-white focus:outline-none focus:border-copper-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-espresso-300 mb-1">Roast Level</label>
+                            <select id="edit-bean-roast" class="w-full px-3 py-2 rounded-xl bg-espresso-900 border border-espresso-700 text-sm text-white focus:outline-none focus:border-copper-500">
+                                <option value="Light">Light</option>
+                                <option value="Medium-Light">Medium-Light</option>
+                                <option value="Medium">Medium</option>
+                                <option value="Medium-Dark">Medium-Dark</option>
+                                <option value="Dark">Dark</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-espresso-300 mb-1">DF64P Grind</label>
+                            <input id="edit-bean-grind" type="number" step="0.5" required class="w-full px-3 py-2 rounded-xl bg-espresso-900 border border-espresso-700 text-sm text-white focus:outline-none focus:border-copper-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-espresso-300 mb-1">Dose (g)</label>
+                            <input id="edit-bean-dose" type="number" step="0.1" class="w-full px-3 py-2 rounded-xl bg-espresso-900 border border-espresso-700 text-sm text-white focus:outline-none focus:border-copper-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-espresso-300 mb-1">Yield (g)</label>
+                            <input id="edit-bean-yield" type="number" step="1" class="w-full px-3 py-2 rounded-xl bg-espresso-900 border border-espresso-700 text-sm text-white focus:outline-none focus:border-copper-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-espresso-300 mb-1">Time (s)</label>
+                            <input id="edit-bean-time" type="number" step="1" class="w-full px-3 py-2 rounded-xl bg-espresso-900 border border-espresso-700 text-sm text-white focus:outline-none focus:border-copper-500">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-espresso-300 mb-1">Puck Screen</label>
+                            <select id="edit-bean-puck-screen" class="w-full px-3 py-2 rounded-xl bg-espresso-900 border border-espresso-700 text-sm text-white focus:outline-none focus:border-copper-500">
+                                <option value="1.7mm">1.7mm</option>
+                                <option value="0.8mm">0.8mm</option>
+                                <option value="None">None</option>
+                            </select>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-xs font-medium text-espresso-300 mb-1">Notes</label>
+                            <input id="edit-bean-notes" type="text" class="w-full px-3 py-2 rounded-xl bg-espresso-900 border border-espresso-700 text-sm text-white focus:outline-none focus:border-copper-500">
+                        </div>
+                    </div>
+                </div>
+                <div class="flex items-center justify-end gap-2 p-5 pt-3 border-t border-espresso-700/60 shrink-0">
+                    <button type="button" id="btn-cancel-edit-bean" class="px-4 py-2 rounded-xl bg-espresso-700 hover:bg-espresso-600 text-white text-xs font-medium">Cancel</button>
+                    <button type="submit" class="px-4 py-2 rounded-xl bg-copper-500 hover:bg-copper-400 text-white text-xs font-semibold">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Task Info / How-To Modal -->
+    <div id="task-info-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm items-center justify-center p-4">
+        <div class="bg-espresso-800 border border-espresso-700 rounded-2xl w-full max-w-md max-h-[85vh] flex flex-col shadow-2xl">
+            <div class="flex items-start justify-between gap-2 p-5 pb-3 border-b border-espresso-700/60 shrink-0">
+                <div class="flex items-start gap-2.5 min-w-0">
+                    <div class="w-8 h-8 rounded-xl bg-copper-500/20 text-copper-400 flex items-center justify-center shrink-0 mt-0.5">
+                        <i data-lucide="info" class="w-4 h-4"></i>
+                    </div>
+                    <h3 id="task-info-title" class="text-base font-bold text-white leading-snug break-words">How To</h3>
+                </div>
+                <button id="btn-close-task-info" class="p-1.5 rounded-lg hover:bg-espresso-700 text-espresso-400 shrink-0">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <div id="task-info-body" class="p-5 overflow-y-auto space-y-3 text-xs text-espresso-200 leading-relaxed"></div>
+            <div class="flex justify-end p-5 pt-3 border-t border-espresso-700/60 shrink-0">
+                <button id="btn-done-task-info" class="px-4 py-2 rounded-xl bg-copper-500 hover:bg-copper-400 text-white text-xs font-semibold">Got it</button>
+            </div>
+        </div>
+    </div>
+
     <script>
+        const APP_VERSION = '1.3';
         const STORAGE_KEY = 'lelit_elizabeth_tracker_v2';
         const THEME_KEY = 'lelit_elizabeth_theme';
+        const TANK_REFILL_LITERS = 2.0;
+        const AVG_REFILL_DAYS = 3.5;
+
+        const TASK_HOW_TO = {
+            daily_flush: [
+                'Insert the blind basket into your portafilter and lock it into the group head.',
+                'Run the brew pump for 10 seconds, then stop and rest 5 seconds. Repeat 3–4 times.',
+                'Remove and rinse the portafilter and wipe the shower screen with a clean damp cloth.',
+                'Purge the steam wand for 2 seconds right after frothing milk and wipe it clean.'
+            ],
+            water_tank_clean: [
+                'Turn off the machine and remove the water tank (detach the Lelit resin filter gently first).',
+                'Wash the tank inside and out with warm water and mild dish soap using a soft sponge (every 2 weeks).',
+                'Rinse thoroughly several times until zero soap residue or scent remains.',
+                'Re-attach the resin filter and refill with Aquaphor-filtered water.'
+            ],
+            cafiza_backflush: [
+                'Insert the blind basket and add ~3g (about half a teaspoon) of Cafiza powder.',
+                'Lock in the portafilter and run the pump: 10 seconds ON, 10 seconds OFF × 5 cycles.',
+                'Unlock, dump and rinse the portafilter and blind basket thoroughly.',
+                'Re-insert the clean blind basket and run 5 more cycles with plain water to rinse out any detergent.'
+            ],
+            steam_refresh: [
+                'Make sure the machine is up to temperature and the steam boiler is pressurized.',
+                'Place a heat-safe pitcher under the hot water wand.',
+                'Open the hot water valve and dispense ~150–200ml of water so fresh filtered water refills the steam boiler.',
+                'This prevents mineral concentration over time without needing to descale prematurely.'
+            ],
+            resin_filter: [
+                'Turn off and unplug the machine, then remove the water tank.',
+                'Pull off the old Lelit resin filter and soak the new filter in cold water for 2–3 minutes.',
+                'Push the new filter firmly onto the intake tube, refill with Aquaphor-filtered water, and run ~100ml through the group head to prime.',
+                'Because you pre-filter with Aquaphor, 35L is set to 60 days (2 months). When marked Done, it upgrades to 70L at 120 days (4 months) and resets your water refill log.'
+            ],
+            group_gasket: [
+                'Inspect the rubber group gasket for cracks, brittleness, or leaking around the portafilter rim.',
+                'Use a flathead screwdriver or pick to gently pry out the old gasket if it is worn.',
+                'Clean the groove thoroughly before pressing the new silicone gasket (rounded side up) into place.'
+            ]
+        };
 
         const DEFAULT_TASKS = [
-            { id: 'daily_flush', title: 'Water Backflush & Steam Wand Purge', category: 'Daily', intervalDays: 1, intervalShots: 0, lastDone: '2026-12-25', lastDoneShots: 0 },
-            { id: 'weekly_tray', title: 'Wash Drip Tray & Shower Screen Wipe', category: 'Weekly', intervalDays: 7, intervalShots: 0, lastDone: '2026-12-20', lastDoneShots: 0 },
-            { id: 'cafiza_backflush', title: 'Chemical Backflush (Cafiza)', category: 'Monthly / Shots', intervalDays: 30, intervalShots: 60, lastDone: '2026-12-18', lastDoneShots: 0 },
+            { id: 'daily_flush', title: 'Water Backflush & Steam Wand Purge', category: 'Daily / Shots', intervalDays: 1, intervalShots: 2, lastDone: '2026-12-25', lastDoneShots: 0 },
+            { id: 'water_tank_clean', title: 'Wash Water Tank with Soap', category: 'Biweekly', intervalDays: 14, intervalShots: 0, lastDone: '2026-12-13', lastDoneShots: 0 },
+            { id: 'cafiza_backflush', title: 'Chemical Backflush (Cafiza)', category: 'Monthly / Shots', intervalDays: 30, intervalShots: 60, lastDone: '2026-12-20', lastDoneShots: 44 },
             { id: 'steam_refresh', title: 'Refresh Steam Boiler Water', category: 'Monthly', intervalDays: 30, intervalShots: 0, lastDone: '2026-11-28', lastDoneShots: 0 },
             { id: 'resin_filter', title: 'Replace Lelit 35L Resin Filter', category: 'Water', intervalDays: 60, intervalShots: 0, lastDone: '2026-11-28', lastDoneShots: 0, upgradeTo70L: true },
             { id: 'group_gasket', title: 'Inspect / Replace Group Gasket', category: 'Yearly', intervalDays: 365, intervalShots: 0, lastDone: '2026-11-28', lastDoneShots: 0 }
@@ -538,7 +742,24 @@
         };
 
         let activeBeanFilter = 'All';
+        let activeLogFilter = 'All';
         let state = loadState();
+
+        function seedShotLog(firstOpStr, dailyCups) {
+            const log = {};
+            const start = new Date(firstOpStr + 'T00:00:00');
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            let total = 0;
+            if (!isNaN(start.getTime())) {
+                for (let d = new Date(start); d < today; d.setDate(d.getDate() + 1)) {
+                    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+                    log[key] = dailyCups;
+                    total += dailyCups;
+                }
+            }
+            return { log, total };
+        }
 
         function loadState() {
             try {
@@ -550,23 +771,105 @@
                     if (!Array.isArray(parsed.history)) parsed.history = [];
                     if (parsed.reminderEnabled === undefined) parsed.reminderEnabled = true;
                     if (!parsed.reminderTime) parsed.reminderTime = '20:00';
+                    if (parsed.waterLiters === undefined) parsed.waterLiters = 0;
+                    if (parsed.waterRefills === undefined) parsed.waterRefills = 0;
+                    if (parsed.lastRefillDate === undefined) parsed.lastRefillDate = '';
+                    if (parsed.todayWaterAdded === undefined) parsed.todayWaterAdded = false;
+                    parsed.tasks = parsed.tasks.filter(t => t.id !== 'weekly_tray' && t.id !== 'biweekly_tank_rinse');
+                    const flush = parsed.tasks.find(t => t.id === 'daily_flush');
+                    if (flush && !flush.intervalShots) {
+                        flush.category = 'Daily / Shots';
+                        flush.intervalShots = parsed.dailyCups || 2;
+                    }
+                    const resin = parsed.tasks.find(t => t.id === 'resin_filter');
+                    if (resin) {
+                        resin.intervalDays = resin.upgradeTo70L ? 60 : 120;
+                    }
+                    const tankTask = parsed.tasks.find(t => t.id === 'water_tank_clean');
+                    if (tankTask) {
+                        tankTask.title = 'Wash Water Tank with Soap';
+                        tankTask.category = 'Biweekly';
+                        tankTask.intervalDays = 14;
+                    } else if (!parsed.tasks.some(t => t.id === 'water_tank_clean')) {
+                        parsed.tasks.splice(1, 0, {
+                            id: 'water_tank_clean',
+                            title: 'Wash Water Tank with Soap',
+                            category: 'Biweekly',
+                            intervalDays: 14,
+                            intervalShots: 0,
+                            lastDone: parsed.firstOperated || '2026-11-28',
+                            lastDoneShots: 0
+                        });
+                    }
                     return parsed;
                 }
             } catch (e) {}
+            const firstOp = '2026-11-28';
+            const pace = 2;
+            const seeded = seedShotLog(firstOp, pace);
+            const cafizaDate = '2026-12-20';
+            const cafizaShots = Math.max(0, Math.round((new Date(cafizaDate + 'T00:00:00') - new Date(firstOp + 'T00:00:00')) / 86400000) * pace);
+            const tasks = JSON.parse(JSON.stringify(DEFAULT_TASKS)).map(t => {
+                if (t.id === 'cafiza_backflush') {
+                    t.lastDone = cafizaDate;
+                    t.lastDoneShots = cafizaShots;
+                } else if (t.id === 'daily_flush') {
+                    t.lastDoneShots = seeded.total;
+                }
+                return t;
+            });
             return {
-                firstOperated: '2026-11-28',
-                dailyCups: 2,
-                totalShots: 0,
+                firstOperated: firstOp,
+                dailyCups: pace,
+                totalShots: seeded.total,
                 todayShots: 0,
                 todayDate: new Date().toDateString(),
+                shotLog: seeded.log,
+                waterLiters: 0,
+                waterRefills: 0,
+                lastRefillDate: '',
+                todayWaterAdded: false,
                 waterNote: 'Aquaphor 200L jar + Lelit 35L resin filter',
                 reminderEnabled: true,
                 reminderTime: '20:00',
                 lastReminderDate: '',
-                tasks: JSON.parse(JSON.stringify(DEFAULT_TASKS)),
-                history: [],
+                tasks,
+                history: [{ title: 'Chemical Backflush (Cafiza)', date: cafizaDate, shots: cafizaShots }],
                 beans: JSON.parse(JSON.stringify(DEFAULT_BEANS))
             };
+        }
+
+        function getTodayKey() {
+            const d = new Date();
+            return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+        }
+
+        function getEstimatedWaterLiters(sinceDateStr) {
+            const start = new Date((sinceDateStr || state.firstOperated || '2026-11-28') + 'T00:00:00');
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            if (isNaN(start.getTime())) return 0;
+            const days = Math.max(0, (today - start) / 86400000);
+            return Number(((days / AVG_REFILL_DAYS) * TANK_REFILL_LITERS).toFixed(1));
+        }
+
+        function getShotTotals() {
+            const log = state.shotLog || {};
+            const now = new Date();
+            now.setHours(0, 0, 0, 0);
+            const weekAgo = new Date(now);
+            weekAgo.setDate(now.getDate() - 6);
+            const monthStart = new Date(now.getFullYear(), now.getMonth(), 1);
+
+            let weekly = 0, monthly = 0;
+            Object.entries(log).forEach(([dateStr, count]) => {
+                const c = Number(count) || 0;
+                const d = new Date(dateStr + 'T00:00:00');
+                if (isNaN(d.getTime())) return;
+                if (d >= weekAgo && d <= now) weekly += c;
+                if (d >= monthStart && d <= now) monthly += c;
+            });
+            return { weekly, monthly, overall: state.totalShots || 0 };
         }
 
         function saveState() {
@@ -632,7 +935,7 @@
                 banner.classList.remove('hidden');
 
                 if ('Notification' in window && Notification.permission === 'granted') {
-                    new Notification('Lelit Elizabeth Check-In', { body: msg });
+                    new Notification('Coffee Machine Care App Check-In', { body: msg });
                 }
                 state.lastReminderDate = todayISO;
                 saveState();
@@ -647,18 +950,55 @@
                     ? 'bg-amber-500/15 text-amber-400 border-amber-500/30'
                     : 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30';
             const shotInfo = task.intervalShots > 0 ? ` • ${Math.max(0, st.shotsLeft)} shots left` : '';
+
+            let dualProgressHtml = '';
+            if (task.id === 'resin_filter') {
+                const baseCap = task.upgradeTo70L ? 35 : 70;
+                const effCap = baseCap * 1.15 * (150 / 180);
+                const actualWater = Number(state.waterLiters) || 0;
+                const estWater = getEstimatedWaterLiters(task.lastDone);
+                const effectiveWater = Math.max(actualWater, estWater);
+                const proportionalShare = effCap > 0 ? (effectiveWater / effCap) : 0;
+                const elapsedDays = Math.max(0, (task.intervalDays || 120) - st.daysLeft);
+                const pTime = Math.min(100, Math.round((elapsedDays / (task.intervalDays || 120)) * 100));
+                const pWater = Math.min(100, Math.round(proportionalShare * 100));
+                const pMax = Math.max(pTime, pWater);
+                const barCls = pMax >= 100 ? 'bg-rose-500' : pMax >= 75 ? 'bg-amber-400' : 'bg-sky-500';
+                dualProgressHtml = `
+                    <div class="mt-2.5 space-y-1.5">
+                        <div class="flex items-center justify-between text-[10px] text-espresso-300 flex-wrap gap-1">
+                            <span>Dual metric: <strong class="text-white">${pMax}%</strong> (Time ${pTime}% • Proportional Water ${pWater}%)</span>
+                            <span class="text-sky-300">Actual: <strong>${actualWater.toFixed(1)}L</strong> • Avg est: <strong>${estWater.toFixed(1)}L</strong> / ${effCap.toFixed(1)}L eff.</span>
+                        </div>
+                        <div class="w-full h-1.5 rounded-full bg-espresso-900 overflow-hidden border border-espresso-700/60">
+                            <div class="h-full ${barCls} transition-all" style="width: ${pMax}%"></div>
+                        </div>
+                        <div class="flex items-center gap-2 pt-0.5">
+                            <button data-quick-water="-2" class="px-2 py-0.5 rounded-md bg-espresso-900 hover:bg-espresso-700 text-[10px] text-espresso-300 border border-espresso-700">-2.0L</button>
+                            <button data-quick-water="2" class="px-2.5 py-0.5 rounded-md bg-sky-600/20 hover:bg-sky-600/35 text-[10px] text-sky-300 border border-sky-500/30">+2.0L Refill</button>
+                        </div>
+                    </div>
+                `;
+            }
+
             return `
                 <div class="bg-espresso-800 border border-espresso-700/70 rounded-2xl p-4 flex items-center justify-between gap-3">
-                    <div class="min-w-0">
+                    <div class="min-w-0 flex-1">
                         <div class="flex items-center gap-2 flex-wrap">
                             <h3 class="font-semibold text-white text-sm truncate">${escapeHtml(task.title)}</h3>
                             <span class="text-[10px] font-medium px-2 py-0.5 rounded-full border ${badgeCls}">${escapeHtml(st.label)}</span>
                         </div>
                         <p class="text-xs text-espresso-400 mt-1">${escapeHtml(task.category)} • Every ${task.intervalDays}d${shotInfo} • Last: ${escapeHtml(task.lastDone)}</p>
+                        ${dualProgressHtml}
                     </div>
-                    <button data-done-task="${escapeHtml(task.id)}" class="shrink-0 px-3 py-2 rounded-xl bg-espresso-700 hover:bg-copper-500 text-white text-xs font-semibold transition-colors">
-                        Mark Done
-                    </button>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button data-info-task="${escapeHtml(task.id)}" title="How to do this task" aria-label="Task info" class="w-8 h-8 rounded-full bg-espresso-900 hover:bg-espresso-700 text-copper-400 border border-espresso-700 flex items-center justify-center transition-colors">
+                            <i data-lucide="info" class="w-4 h-4"></i>
+                        </button>
+                        <button data-done-task="${escapeHtml(task.id)}" class="px-3 py-2 rounded-xl bg-espresso-700 hover:bg-copper-500 text-white text-xs font-semibold transition-colors">
+                            Mark Done
+                        </button>
+                    </div>
                 </div>
             `;
         }
@@ -712,8 +1052,9 @@
                         <span>Puck: <strong>${escapeHtml(bean.puckScreen || 'None')}</strong></span>
                     </div>
                     ${bean.notes ? `<p class="text-xs text-espresso-400 leading-relaxed">${escapeHtml(bean.notes)}</p>` : ''}
-                    <div class="flex justify-end">
-                        <button data-delete-bean="${escapeHtml(bean.id)}" class="text-[11px] text-espresso-400 hover:text-rose-400 transition-colors">Delete</button>
+                    <div class="flex justify-end gap-3 pt-1">
+                        <button data-edit-bean="${escapeHtml(bean.id)}" class="text-[11px] font-medium text-copper-400 hover:underline transition-colors">Modify</button>
+                        <button data-delete-bean="${escapeHtml(bean.id)}" class="text-[11px] font-medium text-espresso-400 hover:text-rose-400 transition-colors">Delete</button>
                     </div>
                 </div>
             `).join('');
@@ -726,24 +1067,73 @@
                 const currDate = new Date(todayStr);
                 const daysPassed = Math.max(1, Math.round((currDate - prevDate) / 86400000));
                 const pace = state.dailyCups || 2;
+                const waterDailyPace = TANK_REFILL_LITERS / AVG_REFILL_DAYS;
                 let autoAdded = 0;
+                let autoWater = 0;
                 if ((state.todayShots || 0) === 0 && !isNaN(prevDate.getTime())) autoAdded += pace;
                 if (daysPassed > 1 && !isNaN(prevDate.getTime())) autoAdded += (daysPassed - 1) * pace;
+                if (!state.todayWaterAdded && !isNaN(prevDate.getTime())) autoWater += waterDailyPace;
+                if (daysPassed > 1 && !isNaN(prevDate.getTime())) autoWater += (daysPassed - 1) * waterDailyPace;
                 if (autoAdded > 0) {
                     state.totalShots = (state.totalShots || 0) + autoAdded;
+                    if (!state.shotLog) state.shotLog = {};
+                    const prevKey = `${prevDate.getFullYear()}-${String(prevDate.getMonth() + 1).padStart(2, '0')}-${String(prevDate.getDate()).padStart(2, '0')}`;
+                    if (!isNaN(prevDate.getTime()) && (state.todayShots || 0) === 0) {
+                        state.shotLog[prevKey] = (state.shotLog[prevKey] || 0) + pace;
+                    }
+                    if (daysPassed > 1 && !isNaN(prevDate.getTime())) {
+                        for (let i = 1; i < daysPassed; i++) {
+                            const d = new Date(prevDate.getTime() + i * 86400000);
+                            const dk = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+                            state.shotLog[dk] = (state.shotLog[dk] || 0) + pace;
+                        }
+                    }
                     showToast(`Auto-added ${autoAdded} assumed shot${autoAdded > 1 ? 's' : ''} (${pace}/day pace)`);
+                }
+                if (autoWater > 0) {
+                    state.waterLiters = Number(((Number(state.waterLiters) || 0) + autoWater).toFixed(1));
                 }
                 state.todayDate = todayStr;
                 state.todayShots = 0;
+                state.todayWaterAdded = false;
                 saveState();
             }
 
-            document.getElementById('stat-total-shots').textContent = state.totalShots;
+            const totals = getShotTotals();
             document.getElementById('stat-today-shots').textContent = state.todayShots;
+            document.getElementById('stat-weekly-shots').textContent = totals.weekly;
+            document.getElementById('stat-monthly-shots').textContent = totals.monthly;
+            document.getElementById('stat-total-shots').textContent = totals.overall;
+            const shotsCtxEl = document.getElementById('shots-context-note');
+            if (shotsCtxEl) {
+                const sinceDate = state.firstOperated || '2026-11-28';
+                const pace = state.dailyCups || 2;
+                shotsCtxEl.textContent = `Total shots pulled since ${sinceDate} (${pace}/day pace)`;
+            }
             document.getElementById('stat-first-op').textContent = state.firstOperated || '2026-11-28';
             document.getElementById('stat-pace').textContent = `${state.dailyCups || 2}/day`;
             document.getElementById('stat-reminder').textContent = state.reminderEnabled ? (state.reminderTime || '20:00') : 'Off';
             document.getElementById('stat-water').textContent = state.waterNote || 'Aquaphor 200L + Lelit 35L';
+
+            // Water Refill Log UI
+            const resinTask = state.tasks.find(t => t.id === 'resin_filter');
+            const filterCap = (resinTask && !resinTask.upgradeTo70L) ? 70 : 35;
+            const effCap = filterCap * 1.15 * (150 / 180);
+            const estWater = getEstimatedWaterLiters(resinTask ? resinTask.lastDone : state.firstOperated);
+            const actualWater = Math.max(Number(state.waterLiters) || 0, estWater);
+            const effectiveWater = actualWater;
+            const waterPct = Math.min(100, Math.round((effectiveWater / effCap) * 100));
+            document.getElementById('stat-water-liters').textContent = actualWater.toFixed(1);
+            document.getElementById('stat-water-avg').textContent = `${estWater.toFixed(1)}L`;
+            document.getElementById('stat-filter-capacity').textContent = effCap.toFixed(1);
+            document.getElementById('stat-water-refills').textContent = state.waterRefills || 0;
+            document.getElementById('stat-last-refill').textContent = state.lastRefillDate || '—';
+            const guideActual = document.getElementById('guide-water-actual');
+            const guideAvg = document.getElementById('guide-water-avg');
+            const guideShare = document.getElementById('guide-water-share');
+            if (guideActual) guideActual.textContent = `${actualWater.toFixed(1)}L`;
+            if (guideAvg) guideAvg.textContent = `${estWater.toFixed(1)}L`;
+            if (guideShare) guideShare.textContent = `${waterPct}% of ${effCap.toFixed(1)}L eff.`;
 
             let overdue = 0, soon = 0;
             const priorityTasks = [];
@@ -767,11 +1157,31 @@
 
             document.getElementById('tasks-list-container').innerHTML = state.tasks.map(renderTaskCard).join('');
 
+            const logTypes = ['All'];
+            state.tasks.forEach(t => {
+                if (t.title && !logTypes.includes(t.title)) logTypes.push(t.title);
+            });
+            state.history.forEach(h => {
+                if (h.title && !logTypes.includes(h.title)) logTypes.push(h.title);
+            });
+            if (!logTypes.includes(activeLogFilter)) activeLogFilter = 'All';
+
+            const logFilterEl = document.getElementById('log-filter-select');
+            if (logFilterEl) {
+                logFilterEl.innerHTML = logTypes.map(type =>
+                    `<option value="${escapeHtml(type)}" ${type === activeLogFilter ? 'selected' : ''}>${escapeHtml(type)}</option>`
+                ).join('');
+            }
+
+            const filteredHistory = activeLogFilter === 'All'
+                ? state.history
+                : state.history.filter(h => h.title === activeLogFilter);
+
             const logEl = document.getElementById('log-list-container');
-            if (state.history.length === 0) {
-                logEl.innerHTML = `<div class="bg-espresso-800/60 border border-espresso-700/50 rounded-2xl p-6 text-center text-xs text-espresso-400">No completed maintenance logged yet.</div>`;
+            if (filteredHistory.length === 0) {
+                logEl.innerHTML = `<div class="bg-espresso-800/60 border border-espresso-700/50 rounded-2xl p-6 text-center text-xs text-espresso-400">No completed maintenance logged for this filter yet.</div>`;
             } else {
-                logEl.innerHTML = state.history.map(h => `
+                logEl.innerHTML = filteredHistory.map(h => `
                     <div class="bg-espresso-800 border border-espresso-700/60 rounded-xl p-3.5 flex items-center justify-between gap-2">
                         <div>
                             <div class="text-sm font-medium text-white">${escapeHtml(h.title)}</div>
@@ -799,7 +1209,17 @@
             });
             document.querySelectorAll('.nav-btn-mob').forEach(b => {
                 const active = b.dataset.page === page;
-                b.className = `nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium transition-colors ${active ? 'text-copper-400' : 'text-espresso-400'}`;
+                if (b.dataset.page === 'home') {
+                    b.className = `nav-btn-mob flex flex-col items-center gap-1 -mt-5 px-2 transition-transform active:scale-95 ${active ? 'text-copper-400' : 'text-espresso-400'}`;
+                    const pill = b.querySelector('.home-nav-pill');
+                    if (pill) {
+                        pill.className = `home-nav-pill w-14 h-14 rounded-full flex items-center justify-center border-4 border-espresso-950 transition-all ${active
+                            ? 'bg-gradient-to-br from-copper-400 to-copper-600 text-white shadow-lg shadow-copper-500/40 ring-2 ring-copper-400/70'
+                            : 'bg-espresso-800 text-espresso-200 shadow-md ring-1 ring-espresso-700'}`;
+                    }
+                } else {
+                    b.className = `nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium transition-colors ${active ? 'text-copper-400' : 'text-espresso-400'}`;
+                }
             });
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
@@ -807,6 +1227,29 @@
         document.addEventListener('click', e => {
             const nav = e.target.closest('[data-page]');
             if (nav) { switchPage(nav.dataset.page); return; }
+            const infoBtn = e.target.closest('[data-info-task]');
+            if (infoBtn) {
+                openTaskInfoModal(infoBtn.dataset.infoTask);
+                return;
+            }
+            const quickWaterBtn = e.target.closest('[data-quick-water]');
+            if (quickWaterBtn) {
+                const delta = Number(quickWaterBtn.dataset.quickWater) || 0;
+                if (delta > 0) {
+                    state.waterLiters = Number(((Number(state.waterLiters) || 0) + delta).toFixed(1));
+                    state.waterRefills = (state.waterRefills || 0) + 1;
+                    state.lastRefillDate = getTodayKey();
+                    state.todayWaterAdded = true;
+                    showToast(`Logged +${delta.toFixed(1)}L water refill`);
+                } else {
+                    if ((state.waterRefills || 0) > 0) state.waterRefills--;
+                    state.waterLiters = Math.max(0, Number(((Number(state.waterLiters) || 0) + delta).toFixed(1)));
+                    showToast(`Removed ${Math.abs(delta).toFixed(1)}L`);
+                }
+                saveState();
+                render();
+                return;
+            }
             const doneBtn = e.target.closest('[data-done-task]');
             if (doneBtn) {
                 const task = state.tasks.find(t => t.id === doneBtn.dataset.doneTask);
@@ -820,7 +1263,13 @@
                     task.intervalDays = 120;
                     task.upgradeTo70L = false;
                     state.waterNote = 'Aquaphor 200L jar + Lelit 70L resin filter';
-                    showToast('Marked done & upgraded to 70L (120d)!');
+                    state.waterLiters = 0;
+                    state.waterRefills = 0;
+                    showToast('Marked done & upgraded to 70L (4 months / 120d)!');
+                } else if (task.id === 'resin_filter') {
+                    state.waterLiters = 0;
+                    state.waterRefills = 0;
+                    showToast(`Marked "${task.title}" done & reset water log`);
                 } else {
                     showToast(`Marked "${task.title}" done`);
                 }
@@ -836,6 +1285,11 @@
                 showToast('Bean removed');
                 return;
             }
+            const editBeanBtn = e.target.closest('[data-edit-bean]');
+            if (editBeanBtn) {
+                openEditBeanModal(editBeanBtn.dataset.editBean);
+                return;
+            }
             const filterBtn = e.target.closest('.bean-filter-btn');
             if (filterBtn) {
                 activeBeanFilter = filterBtn.dataset.beanFilter;
@@ -847,19 +1301,49 @@
             }
         });
 
+        document.getElementById('log-filter-select').addEventListener('change', e => {
+            activeLogFilter = e.target.value;
+            render();
+        });
+
         document.getElementById('btn-dismiss-reminder').addEventListener('click', () => {
             document.getElementById('reminder-banner').classList.add('hidden');
         });
 
         document.getElementById('btn-add-shot').addEventListener('click', () => {
+            const key = getTodayKey();
+            if (!state.shotLog) state.shotLog = {};
             state.totalShots++;
             state.todayShots++;
+            state.shotLog[key] = state.todayShots;
             saveState();
             render();
         });
         document.getElementById('btn-minus-shot').addEventListener('click', () => {
+            const key = getTodayKey();
+            if (!state.shotLog) state.shotLog = {};
             if (state.totalShots > 0) state.totalShots--;
-            if (state.todayShots > 0) state.todayShots--;
+            if (state.todayShots > 0) {
+                state.todayShots--;
+                state.shotLog[key] = state.todayShots;
+            }
+            saveState();
+            render();
+        });
+
+        // Water Refill buttons
+        document.getElementById('btn-add-water').addEventListener('click', () => {
+            state.waterLiters = Number(((Number(state.waterLiters) || 0) + TANK_REFILL_LITERS).toFixed(1));
+            state.waterRefills = (state.waterRefills || 0) + 1;
+            state.lastRefillDate = getTodayKey();
+            state.todayWaterAdded = true;
+            saveState();
+            render();
+            showToast(`Logged +${TANK_REFILL_LITERS}L water refill`);
+        });
+        document.getElementById('btn-minus-water').addEventListener('click', () => {
+            if ((state.waterRefills || 0) > 0) state.waterRefills--;
+            state.waterLiters = Math.max(0, Number(((Number(state.waterLiters) || 0) - TANK_REFILL_LITERS).toFixed(1)));
             saveState();
             render();
         });
@@ -886,17 +1370,87 @@
         });
 
         function exportJson() {
-            const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+            const blob = new Blob([JSON.stringify({ app: 'CoffeeMachineCareApp', version: APP_VERSION, ...state }, null, 2)], { type: 'application/json' });
             const url = URL.createObjectURL(blob);
             const a = document.createElement('a');
             a.href = url;
-            a.download = `lelit-elizabeth-backup-${new Date().toISOString().slice(0, 10)}.json`;
+            a.download = `CoffeeMachineCareApp-v${APP_VERSION}-backup-${new Date().toISOString().slice(0, 10)}.json`;
             a.click();
             URL.revokeObjectURL(url);
             showToast('Backup exported');
         }
         document.getElementById('btn-export').addEventListener('click', exportJson);
         document.getElementById('btn-export-side').addEventListener('click', exportJson);
+
+        const taskInfoModal = document.getElementById('task-info-modal');
+        function openTaskInfoModal(taskId) {
+            const task = state.tasks.find(t => t.id === taskId);
+            if (!task) return;
+            const steps = TASK_HOW_TO[taskId] || ['No detailed guide available for this task yet.'];
+            document.getElementById('task-info-title').textContent = task.title;
+            document.getElementById('task-info-body').innerHTML = `
+                <div class="text-[11px] text-copper-400 font-medium">${escapeHtml(task.category)} • Every ${task.intervalDays} day${task.intervalDays > 1 ? 's' : ''}${task.intervalShots > 0 ? ` / ${task.intervalShots} shots` : ''}</div>
+                <ol class="space-y-2 list-decimal list-inside">
+                    ${steps.map(s => `<li>${escapeHtml(s)}</li>`).join('')}
+                </ol>
+            `;
+            taskInfoModal.classList.remove('hidden');
+            taskInfoModal.classList.add('flex');
+            if (window.lucide) lucide.createIcons();
+        }
+        function closeTaskInfoModal() {
+            taskInfoModal.classList.add('hidden');
+            taskInfoModal.classList.remove('flex');
+        }
+        document.getElementById('btn-close-task-info').addEventListener('click', closeTaskInfoModal);
+        document.getElementById('btn-done-task-info').addEventListener('click', closeTaskInfoModal);
+
+        const editBeanModal = document.getElementById('edit-bean-modal');
+        function openEditBeanModal(beanId) {
+            const bean = state.beans.find(b => b.id === beanId);
+            if (!bean) return;
+            document.getElementById('edit-bean-id').value = bean.id;
+            document.getElementById('edit-bean-roaster').value = bean.roaster || '';
+            document.getElementById('edit-bean-name').value = bean.name || '';
+            document.getElementById('edit-bean-roast').value = bean.roast || 'Medium-Dark';
+            document.getElementById('edit-bean-grind').value = bean.grind ?? '';
+            document.getElementById('edit-bean-dose').value = bean.dose ?? 18;
+            document.getElementById('edit-bean-yield').value = bean.yield ?? 36;
+            document.getElementById('edit-bean-time').value = bean.time ?? 28;
+            document.getElementById('edit-bean-puck-screen').value = bean.puckScreen || 'None';
+            document.getElementById('edit-bean-notes').value = bean.notes || '';
+            editBeanModal.classList.remove('hidden');
+            editBeanModal.classList.add('flex');
+            if (window.lucide) lucide.createIcons();
+        }
+        function closeEditBeanModal() {
+            editBeanModal.classList.add('hidden');
+            editBeanModal.classList.remove('flex');
+        }
+        document.getElementById('btn-close-edit-bean').addEventListener('click', closeEditBeanModal);
+        document.getElementById('btn-cancel-edit-bean').addEventListener('click', closeEditBeanModal);
+        document.getElementById('edit-bean-form').addEventListener('submit', e => {
+            e.preventDefault();
+            const id = document.getElementById('edit-bean-id').value;
+            const idx = state.beans.findIndex(b => b.id === id);
+            if (idx === -1) return;
+            state.beans[idx] = {
+                ...state.beans[idx],
+                roaster: document.getElementById('edit-bean-roaster').value.trim(),
+                name: document.getElementById('edit-bean-name').value.trim(),
+                roast: document.getElementById('edit-bean-roast').value,
+                grind: parseFloat(document.getElementById('edit-bean-grind').value),
+                dose: parseFloat(document.getElementById('edit-bean-dose').value) || 18,
+                yield: parseFloat(document.getElementById('edit-bean-yield').value) || 36,
+                time: parseFloat(document.getElementById('edit-bean-time').value) || 28,
+                puckScreen: document.getElementById('edit-bean-puck-screen').value,
+                notes: document.getElementById('edit-bean-notes').value.trim()
+            };
+            saveState();
+            renderBeans();
+            closeEditBeanModal();
+            showToast(`Updated ${state.beans[idx].roaster} ${state.beans[idx].name}`);
+        });
 
         const settingsModal = document.getElementById('settings-modal');
         function openSettings() {
@@ -935,25 +1489,13 @@
             showToast('Settings saved');
         });
         document.getElementById('btn-factory-reset').addEventListener('click', () => {
-            state = {
-                firstOperated: '2026-11-28',
-                dailyCups: 2,
-                totalShots: 0,
-                todayShots: 0,
-                todayDate: new Date().toDateString(),
-                waterNote: 'Aquaphor 200L jar + Lelit 35L resin filter',
-                reminderEnabled: true,
-                reminderTime: '20:00',
-                lastReminderDate: '',
-                tasks: JSON.parse(JSON.stringify(DEFAULT_TASKS)),
-                history: [],
-                beans: JSON.parse(JSON.stringify(DEFAULT_BEANS))
-            };
+            localStorage.removeItem(STORAGE_KEY);
+            state = loadState();
             saveState();
             render();
             settingsModal.classList.add('hidden');
             settingsModal.classList.remove('flex');
-            showToast('All data reset');
+            showToast('All data reset to seeded defaults');
         });
 
         function applyTheme(theme) {
@@ -987,7 +1529,7 @@
                 const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ contents: [{ parts: [{ text: `Context (Lelit Elizabeth PL92T tracker JSON): ${JSON.stringify(state)}\n\nQuestion: ${prompt}` }] }] })
+                    body: JSON.stringify({ contents: [{ parts: [{ text: `Context (CoffeeMachineCareApp v${APP_VERSION} / Lelit Elizabeth PL92T tracker JSON): ${JSON.stringify(state)}\n\nQuestion: ${prompt}` }] }] })
                 });
                 const data = await res.json();
                 out.textContent = data?.candidates?.[0]?.content?.parts?.[0]?.text || 'No response received.';
