@@ -3,7 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coffee Machine Care App v1.8 — Lelit Elizabeth</title>
+    <title>Coffee Machine Care App v1.9 — Lelit Elizabeth</title>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Coffee Care">
+    <meta name="theme-color" content="#c9713b">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,6 +72,7 @@
         }
         html:not(.dark) .bg-espresso-800,
         html:not(.dark) .bg-espresso-800\/80,
+        html:not(.dark) .bg-espresso-800\/70,
         html:not(.dark) .bg-espresso-800\/60 {
             background-color: #ffffff !important;
         }
@@ -117,9 +121,9 @@
             <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-copper-500 to-copper-600 flex items-center justify-center shadow-lg shrink-0">
                 <i data-lucide="coffee" class="w-5 h-5 text-white"></i>
             </div>
-            <div>
+            <div class="min-w-0">
                 <h1 class="font-bold text-white text-sm leading-tight">Coffee Machine Care App</h1>
-                <p class="text-[11px] text-espresso-400">v1.8 • Lelit Elizabeth PL92T</p>
+                <p class="text-[11px] text-espresso-400">v1.9 • Lelit Elizabeth PL92T</p>
             </div>
         </div>
 
@@ -169,50 +173,53 @@
     <!-- Main Content Area -->
     <div class="flex-1 flex flex-col min-w-0 pb-24 md:pb-6">
         <!-- Mobile Header -->
-        <header class="md:hidden sticky top-0 z-30 bg-espresso-900/95 backdrop-blur border-b border-espresso-700/60 px-3 py-2.5 flex items-center justify-between gap-2">
-            <div class="flex items-center gap-2 min-w-0">
+        <header class="md:hidden sticky top-0 z-30 bg-espresso-900/95 backdrop-blur border-b border-espresso-700/60 px-3.5 py-2.5 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0 flex-1">
                 <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-copper-500 to-copper-600 flex items-center justify-center shrink-0">
                     <i data-lucide="coffee" class="w-4 h-4 text-white"></i>
                 </div>
                 <div class="min-w-0">
                     <h1 class="font-bold text-white text-[13px] leading-tight">Coffee Machine Care App</h1>
-                    <p class="text-[10px] text-espresso-400">v1.8 • PL92T Tracker</p>
+                    <p class="text-[10px] text-espresso-400">v1.9 • PL92T Tracker</p>
                 </div>
             </div>
             <div class="flex items-center gap-1.5 shrink-0">
                 <button data-page="agent" title="Gemini Agent" class="p-2 rounded-xl bg-copper-500/15 hover:bg-copper-500/25 text-copper-400 border border-copper-500/30 transition-colors">
                     <i data-lucide="sparkles" class="w-4 h-4"></i>
                 </button>
-                <button id="btn-mobile-menu" title="Menu" aria-label="Open menu" class="p-2 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-200 border border-espresso-700 transition-colors">
+                <button id="btn-menu-open" title="Menu" aria-label="Open menu" class="p-2 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-200 border border-espresso-700 transition-colors">
                     <i data-lucide="menu" class="w-4 h-4"></i>
                 </button>
             </div>
         </header>
 
-        <!-- Mobile Slide-Out Menu Drawer (from right) -->
-        <div id="mobile-menu-backdrop" class="hidden md:hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm opacity-0 transition-opacity duration-200">
-            <aside id="mobile-menu-drawer" class="absolute top-0 right-0 h-full w-64 max-w-[80vw] bg-espresso-900 border-l border-espresso-700/80 shadow-2xl p-4 flex flex-col gap-4 translate-x-full transition-transform duration-200 ease-out">
+        <!-- Mobile Slide-Out Right Menu Drawer -->
+        <div id="mobile-menu-overlay" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm md:hidden">
+            <div id="mobile-menu-drawer" class="absolute top-0 right-0 h-full w-72 max-w-[82vw] bg-espresso-900 border-l border-espresso-700/80 shadow-2xl p-4 flex flex-col gap-3">
                 <div class="flex items-center justify-between pb-3 border-b border-espresso-700/60">
-                    <span class="text-sm font-bold text-white">Menu</span>
-                    <button id="btn-close-mobile-menu" class="p-1.5 rounded-lg hover:bg-espresso-800 text-espresso-400">
+                    <div>
+                        <div class="text-sm font-bold text-white">Menu</div>
+                        <div class="text-[10px] text-espresso-400">Coffee Machine Care App v1.9</div>
+                    </div>
+                    <button id="btn-menu-close" class="p-1.5 rounded-lg hover:bg-espresso-800 text-espresso-300">
                         <i data-lucide="x" class="w-4 h-4"></i>
                     </button>
                 </div>
                 <div class="space-y-2">
-                    <button id="btn-theme" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-200 text-sm font-medium border border-espresso-700 transition-colors">
+                    <button id="btn-theme" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-200 text-xs font-medium border border-espresso-700 transition-colors">
                         <i data-lucide="sun" class="w-4 h-4 theme-icon text-copper-400"></i>
                         <span class="theme-label">Light Mode</span>
                     </button>
-                    <button id="btn-export" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-200 text-sm font-medium border border-espresso-700 transition-colors">
+                    <button id="btn-export" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-200 text-xs font-medium border border-espresso-700 transition-colors">
                         <i data-lucide="download" class="w-4 h-4 text-copper-400"></i>
                         <span>Export Backup JSON</span>
                     </button>
-                    <button id="btn-settings" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-200 text-sm font-medium border border-espresso-700 transition-colors">
+                    <button id="btn-settings" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-espresso-800 hover:bg-espresso-700 text-espresso-200 text-xs font-medium border border-espresso-700 transition-colors">
                         <i data-lucide="settings" class="w-4 h-4 text-copper-400"></i>
                         <span>Machine Settings</span>
                     </button>
                 </div>
-            </aside>
+            </div>
         </div>
 
         <main class="max-w-4xl w-full mx-auto p-4 md:p-6 space-y-6">
@@ -270,7 +277,7 @@
                             <span class="text-xs text-espresso-400">/ <span id="stat-filter-capacity">33.5</span>L eff. • Avg est: <strong id="stat-water-avg" class="text-sky-300">0.0L</strong></span>
                         </div>
                         <div class="text-[11px] text-espresso-400 mt-1">
-                            Refills logged: <strong id="stat-water-refills" class="text-espresso-200">0</strong> • Avg pace: 2.0L / 3.5d • Last refill: <strong id="stat-last-refill" class="text-espresso-200">—</strong>
+                            Refills logged: <strong id="stat-water-refills" class="text-espresso-200">0</strong> • Auto pace: 2.0L / 3.5d • Last refill: <strong id="stat-last-refill" class="text-espresso-200">—</strong>
                         </div>
                     </div>
                     <div class="flex items-center gap-2">
@@ -305,8 +312,8 @@
                         <button data-page="tasks" class="text-xs text-copper-400 hover:underline">View all tasks →</button>
                     </div>
 
-                    <!-- Friendly Reminder (first in tasks section) -->
-                    <div id="home-reminders" class="bg-espresso-800/70 border border-copper-500/30 rounded-2xl p-4 flex items-start gap-3">
+                    <!-- Friendly Reminder first in tasks -->
+                    <div id="home-reminders" class="bg-espresso-800/70 border border-espresso-700/60 rounded-2xl p-4 flex items-start gap-3">
                         <div class="w-8 h-8 rounded-xl bg-copper-500/15 text-copper-400 flex items-center justify-center shrink-0">
                             <i data-lucide="droplets" class="w-4 h-4"></i>
                         </div>
@@ -441,7 +448,7 @@
                         <ul class="text-xs text-espresso-300 space-y-1.5 list-disc list-inside">
                             <li>Pre-filter tap water in your 200L Aquaphor Mg+ jar before filling the tank.</li>
                             <li>Avg refill pace: ~2.0L every 3.5 days (~0.57L/day).</li>
-                            <li>Replace <strong>Aquaphor 200L</strong> every <strong>60 days</strong>, <strong>Lelit 35L</strong> every <strong>60 days</strong>, and upgraded <strong>Lelit 70L</strong> every <strong>120 days</strong>.</li>
+                            <li>With pre-filtered water (180 mg/L assumption), the first Lelit 35L resin filter is set to <strong>2 months (60 days)</strong>, upgrading to <strong>70L at 4 months (120 days)</strong>.</li>
                         </ul>
                         <div id="guides-filter-water-summary" class="mt-2 pt-2 border-t border-espresso-700/60 text-[11px] text-sky-300 flex items-center justify-between gap-2">
                             <span>Actual: <strong id="guide-water-actual">0.0L</strong> • Avg est: <strong id="guide-water-avg">0.0L</strong></span>
@@ -460,7 +467,7 @@
             </section>
 
             <!-- PAGE: SERVICE LOG -->
-            <section id="page-log" class="page-section hidden space-y-5 fade-in">
+            <section id="page-log" class="page-section hidden space-y-6 fade-in">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <div>
                         <h2 class="text-lg font-bold text-white">Service Log</h2>
@@ -471,11 +478,11 @@
                     </select>
                 </div>
 
-                <!-- Shots Pulled So Far -->
-                <div class="space-y-2">
+                <!-- Shots Pulled Section -->
+                <div class="space-y-2.5">
                     <div class="flex items-center justify-between gap-2 flex-wrap">
                         <div class="text-xs font-semibold text-copper-400 uppercase tracking-wider">Shots Pulled So Far</div>
-                        <div id="shots-context-note" class="text-[11px] text-espresso-400">Cumulative machine counter • Used for Cafiza &amp; flush intervals</div>
+                        <div id="shots-context-note" class="text-[11px] text-espresso-400">Total shots pulled since 2026-11-28 (2/day pace)</div>
                     </div>
                     <div class="grid grid-cols-3 gap-3">
                         <div class="bg-espresso-800 border border-espresso-700/60 rounded-2xl p-4">
@@ -496,14 +503,14 @@
                     </div>
                 </div>
 
-                <!-- Visual Separation -->
-                <div class="border-t border-espresso-700/80 pt-5 space-y-3">
-                    <div class="flex items-center justify-between">
-                        <h3 class="text-xs font-semibold text-espresso-200 uppercase tracking-wider flex items-center gap-2">
-                            <i data-lucide="wrench" class="w-3.5 h-3.5 text-emerald-400"></i>
+                <!-- Visual Separation Divider -->
+                <div class="border-t border-espresso-700/70 pt-5 space-y-3">
+                    <div class="flex items-center justify-between gap-2">
+                        <h3 class="text-xs font-semibold text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
+                            <i data-lucide="wrench" class="w-3.5 h-3.5"></i>
                             <span>Maintenance Log</span>
                         </h3>
-                        <span class="text-[11px] text-espresso-500">Completed tasks</span>
+                        <span class="text-[11px] text-espresso-400">Completed tasks</span>
                     </div>
                     <div id="log-list-container" class="space-y-2.5"></div>
                 </div>
@@ -538,27 +545,27 @@
         </main>
     </div>
 
-    <!-- Mobile Bottom Navigation (Centered Special Home Dock) -->
-    <nav class="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-espresso-900/95 backdrop-blur-md border-t border-espresso-700/70 rounded-t-3xl shadow-[0_-8px_30px_rgba(0,0,0,0.45)] flex items-end justify-around px-2 pt-2 pb-2.5">
-        <button data-page="tasks" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[10px] font-medium">
+    <!-- Mobile Bottom Navigation (Home Centered Dock) -->
+    <nav class="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-espresso-900/95 backdrop-blur border-t border-espresso-700/70 rounded-t-3xl shadow-[0_-8px_24px_rgba(0,0,0,0.45)] flex items-end justify-around px-3 pt-1.5 pb-2">
+        <button data-page="tasks" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium">
             <i data-lucide="check-square" class="w-5 h-5"></i>
             <span>Tasks</span>
         </button>
-        <button data-page="beans" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[10px] font-medium">
+        <button data-page="beans" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium">
             <i data-lucide="bean" class="w-5 h-5"></i>
             <span>Beans</span>
         </button>
-        <button data-page="home" data-center="true" class="nav-btn-mob -mt-7 flex flex-col items-center gap-1 text-[10px] font-semibold">
-            <span class="nav-home-circle w-14 h-14 rounded-full flex items-center justify-center border-4 border-espresso-900 shadow-lg transition-all duration-200">
+        <button data-page="home" class="nav-btn-mob nav-btn-home -mt-6 flex flex-col items-center gap-1 transition-all">
+            <span class="home-circle w-14 h-14 rounded-full flex items-center justify-center border-4 border-espresso-900 shadow-lg transition-all">
                 <i data-lucide="home" class="w-6 h-6"></i>
             </span>
-            <span>Home</span>
+            <span class="text-[10px] font-semibold">Home</span>
         </button>
-        <button data-page="guides" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[10px] font-medium">
+        <button data-page="guides" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium">
             <i data-lucide="book-open" class="w-5 h-5"></i>
             <span>Guides</span>
         </button>
-        <button data-page="log" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[10px] font-medium">
+        <button data-page="log" class="nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium">
             <i data-lucide="history" class="w-5 h-5"></i>
             <span>Log</span>
         </button>
@@ -608,7 +615,7 @@
     </div>
 
     <!-- Toast -->
-    <div id="toast" class="hidden fixed bottom-24 md:bottom-6 left-1/2 -translate-x-1/2 z-50 bg-espresso-900 border border-copper-500/40 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-xl"></div>
+    <div id="toast" class="hidden fixed bottom-28 md:bottom-6 left-1/2 -translate-x-1/2 z-50 bg-espresso-900 border border-copper-500/40 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-xl"></div>
 
     <!-- Edit Bean Modal -->
     <div id="edit-bean-modal" class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm items-center justify-center p-4 overflow-y-auto">
@@ -701,7 +708,7 @@
     </div>
 
     <script>
-        const APP_VERSION = '1.8';
+        const APP_VERSION = '1.9';
         const STORAGE_KEY = 'lelit_elizabeth_tracker_v2';
         const THEME_KEY = 'lelit_elizabeth_theme';
         const TANK_REFILL_LITERS = 2.0;
@@ -715,16 +722,16 @@
                 'Purge the steam wand for 2 seconds right after frothing milk and wipe it clean.'
             ],
             water_tank_clean: [
-                'Turn off the machine and remove the Lelit water tank (detach the resin filter gently first), and empty the Aquaphor jar (remove its cartridge first).',
-                'Wash both the Lelit water tank and the Aquaphor jar (including lid) inside and out with warm water and mild dish soap using a soft sponge every 2 weeks.',
-                'Rinse both thoroughly several times until zero soap residue or scent remains.',
-                'Re-insert the Aquaphor cartridge, re-attach the Lelit resin filter, and refill with fresh filtered water.'
+                'Turn off the machine and remove the Lelit water tank (detach the resin filter gently first).',
+                'Empty the Aquaphor pitcher and remove its filter cartridge before washing.',
+                'Wash both the Lelit water tank and the Aquaphor jar inside and out with warm water and mild dish soap using a soft sponge (every 2 weeks).',
+                'Rinse both thoroughly until zero soap residue or scent remains, then re-assemble and refill.'
             ],
             aquaphor_filter: [
-                'Remove the old Aquaphor Maxfor+ Mg+ cartridge from the jar.',
-                'Wash the jar and lid lightly with warm soapy water and rinse thoroughly.',
-                'Submerge the new cartridge in cold water for 10 minutes, shake gently to release air bubbles, and insert it firmly.',
-                'Fill and discard the first 2 full pitchers to flush carbon fines before using for the Lelit tank (60-day hygiene cycle).'
+                'Remove the old Aquaphor Maxfor+ Mg+ cartridge from the pitcher.',
+                'Soak the new cartridge in cold water for 5–10 minutes to purge air bubbles.',
+                'Insert the new cartridge firmly, fill and discard the first two pitchers to flush loose carbon.',
+                'Recommended every 60 days (2 months) for hygiene and taste.'
             ],
             cafiza_backflush: [
                 'Insert the blind basket and add ~3g (about half a teaspoon) of Cafiza powder.',
@@ -777,6 +784,11 @@
         let activeLogFilter = 'All';
         let state = loadState();
 
+        function getTodayKey() {
+            const d = new Date();
+            return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+        }
+
         function seedShotLog(firstOpStr, dailyCups) {
             const log = {};
             const start = new Date(firstOpStr + 'T00:00:00');
@@ -806,13 +818,31 @@
                     if (parsed.waterLiters === undefined) parsed.waterLiters = 0;
                     if (parsed.waterRefills === undefined) parsed.waterRefills = 0;
                     if (parsed.lastRefillDate === undefined) parsed.lastRefillDate = '';
-                    if (!parsed.shotLog || Object.keys(parsed.shotLog).length === 0) {
-                        const seeded = seedShotLog(parsed.firstOperated || '2026-11-28', parsed.dailyCups || 2);
-                        parsed.shotLog = seeded.log;
-                        if (!parsed.totalShots || parsed.totalShots < seeded.total) {
-                            parsed.totalShots = seeded.total;
+
+                    if (!parsed.shotLog || typeof parsed.shotLog !== 'object') {
+                        parsed.shotLog = {};
+                    }
+                    const pace = Number(parsed.dailyCups) || 2;
+                    const firstOp = parsed.firstOperated || '2026-11-28';
+                    const start = new Date(firstOp + 'T00:00:00');
+                    const today = new Date();
+                    today.setHours(0, 0, 0, 0);
+                    let logSum = 0;
+                    if (!isNaN(start.getTime())) {
+                        for (let d = new Date(start); d < today; d.setDate(d.getDate() + 1)) {
+                            const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+                            if (parsed.shotLog[key] === undefined) {
+                                parsed.shotLog[key] = pace;
+                            }
+                            logSum += Number(parsed.shotLog[key]) || 0;
                         }
                     }
+                    const todayKey = getTodayKey();
+                    logSum += Number(parsed.shotLog[todayKey] ?? parsed.todayShots ?? 0) || 0;
+                    if (!parsed.totalShots || parsed.totalShots < logSum) {
+                        parsed.totalShots = logSum;
+                    }
+
                     parsed.tasks = parsed.tasks.filter(t => t.id !== 'weekly_tray' && t.id !== 'biweekly_tank_rinse');
                     const flush = parsed.tasks.find(t => t.id === 'daily_flush');
                     if (flush && !flush.intervalShots) {
@@ -885,11 +915,6 @@
                 history: [{ title: 'Chemical Backflush (Cafiza)', date: cafizaDate, shots: cafizaShots }],
                 beans: JSON.parse(JSON.stringify(DEFAULT_BEANS))
             };
-        }
-
-        function getTodayKey() {
-            const d = new Date();
-            return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
         }
 
         function getEstimatedWaterLiters(sinceDateStr) {
@@ -983,7 +1008,7 @@
                 banner.classList.remove('hidden');
 
                 if ('Notification' in window && Notification.permission === 'granted') {
-                    new Notification('Coffee Machine Care App', { body: msg });
+                    new Notification('Coffee Machine Care Check-In', { body: msg });
                 }
                 state.lastReminderDate = todayISO;
                 saveState();
@@ -1015,7 +1040,7 @@
                 dualProgressHtml = `
                     <div class="mt-2.5 space-y-1.5">
                         <div class="flex items-center justify-between text-[10px] text-espresso-300 flex-wrap gap-1">
-                            <span>Dual metric: <strong class="text-white">${pMax}%</strong> (Time ${pTime}% • Proportional Water ${pWater}%)</span>
+                            <span>Dual metric: <strong class="text-white">${pMax}%</strong> (Time ${pTime}% • Water ${pWater}%)</span>
                             <span class="text-sky-300">Actual: <strong>${actualWater.toFixed(1)}L</strong> • Avg est: <strong>${estWater.toFixed(1)}L</strong> / ${effCap.toFixed(1)}L eff.</span>
                         </div>
                         <div class="w-full h-1.5 rounded-full bg-espresso-900 overflow-hidden border border-espresso-700/60">
@@ -1155,7 +1180,7 @@
             document.getElementById('stat-reminder').textContent = state.reminderEnabled ? (state.reminderTime || '20:00') : 'Off';
             document.getElementById('stat-water').textContent = state.waterNote || 'Aquaphor 200L + Lelit 35L';
 
-            // Water Refill Log UI (counts daily automatically even without manual refills)
+            // Water Refill Log UI (auto-counts daily even without manual refills)
             const resinTask = state.tasks.find(t => t.id === 'resin_filter');
             const filterCap = (resinTask && !resinTask.upgradeTo70L) ? 70 : 35;
             const effCap = filterCap * 1.15 * (150 / 180);
@@ -1167,7 +1192,7 @@
             document.getElementById('stat-water-avg').textContent = `${estWater.toFixed(1)}L`;
             document.getElementById('stat-filter-capacity').textContent = effCap.toFixed(1);
             document.getElementById('stat-water-refills').textContent = state.waterRefills || 0;
-            document.getElementById('stat-last-refill').textContent = state.lastRefillDate || '—';
+            document.getElementById('stat-last-refill').textContent = state.lastRefillDate || 'Auto';
             const guideActual = document.getElementById('guide-water-actual');
             const guideAvg = document.getElementById('guide-water-avg');
             const guideShare = document.getElementById('guide-water-share');
@@ -1249,18 +1274,33 @@
             });
             document.querySelectorAll('.nav-btn-mob').forEach(b => {
                 const active = b.dataset.page === page;
-                if (b.dataset.center === 'true') {
-                    b.className = `nav-btn-mob -mt-7 flex flex-col items-center gap-1 text-[10px] font-semibold transition-colors ${active ? 'text-copper-400' : 'text-espresso-400'}`;
-                    const circle = b.querySelector('.nav-home-circle');
+                if (b.dataset.page === 'home') {
+                    b.className = `nav-btn-mob nav-btn-home -mt-6 flex flex-col items-center gap-1 transition-all ${active ? 'text-copper-400' : 'text-espresso-400'}`;
+                    const circle = b.querySelector('.home-circle');
                     if (circle) {
-                        circle.className = `nav-home-circle w-14 h-14 rounded-full flex items-center justify-center border-4 border-espresso-900 shadow-lg transition-all duration-200 ${active ? 'bg-gradient-to-br from-copper-400 to-copper-600 text-white shadow-copper-500/35 ring-2 ring-copper-400/50 scale-105' : 'bg-espresso-800 text-espresso-200 hover:bg-espresso-700'}`;
+                        circle.className = `home-circle w-14 h-14 rounded-full flex items-center justify-center border-4 border-espresso-900 shadow-lg transition-all ${active ? 'bg-gradient-to-br from-copper-400 to-copper-600 text-white ring-2 ring-copper-400/50' : 'bg-espresso-800 text-espresso-300'}`;
                     }
                 } else {
-                    b.className = `nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[10px] font-medium transition-colors ${active ? 'text-copper-400' : 'text-espresso-400'}`;
+                    b.className = `nav-btn-mob flex flex-col items-center gap-0.5 px-3 py-1.5 rounded-xl text-[10px] font-medium transition-colors ${active ? 'text-copper-400' : 'text-espresso-400'}`;
                 }
             });
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
+
+        // Mobile slide-out menu drawer
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        function openMobileMenu() {
+            mobileMenuOverlay.classList.remove('hidden');
+            if (window.lucide) lucide.createIcons();
+        }
+        function closeMobileMenu() {
+            mobileMenuOverlay.classList.add('hidden');
+        }
+        document.getElementById('btn-menu-open').addEventListener('click', openMobileMenu);
+        document.getElementById('btn-menu-close').addEventListener('click', closeMobileMenu);
+        mobileMenuOverlay.addEventListener('click', e => {
+            if (e.target === mobileMenuOverlay) closeMobileMenu();
+        });
 
         document.addEventListener('click', e => {
             const nav = e.target.closest('[data-page]');
@@ -1368,6 +1408,7 @@
             render();
         });
 
+        // Water Refill buttons
         document.getElementById('btn-add-water').addEventListener('click', () => {
             state.waterLiters = Number(((Number(state.waterLiters) || 0) + TANK_REFILL_LITERS).toFixed(1));
             state.waterRefills = (state.waterRefills || 0) + 1;
@@ -1405,7 +1446,7 @@
         });
 
         function exportJson() {
-            const payload = { appVersion: APP_VERSION, ...state };
+            const payload = { version: APP_VERSION, ...state };
             const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
             const url = URL.createObjectURL(blob);
             const a = document.createElement('a');
@@ -1413,9 +1454,10 @@
             a.download = `CoffeeMachineCareApp-v${APP_VERSION}-backup-${new Date().toISOString().slice(0, 10)}.json`;
             a.click();
             URL.revokeObjectURL(url);
+            closeMobileMenu();
             showToast('Backup exported');
         }
-        document.getElementById('btn-export').addEventListener('click', () => { closeMobileMenu(); exportJson(); });
+        document.getElementById('btn-export').addEventListener('click', exportJson);
         document.getElementById('btn-export-side').addEventListener('click', exportJson);
 
         const taskInfoModal = document.getElementById('task-info-modal');
@@ -1490,6 +1532,7 @@
 
         const settingsModal = document.getElementById('settings-modal');
         function openSettings() {
+            closeMobileMenu();
             document.getElementById('setting-first-op').value = state.firstOperated || '2026-11-28';
             document.getElementById('setting-daily-cups').value = state.dailyCups || 2;
             document.getElementById('setting-water-note').value = state.waterNote || '';
@@ -1498,7 +1541,7 @@
             settingsModal.classList.remove('hidden');
             settingsModal.classList.add('flex');
         }
-        document.getElementById('btn-settings').addEventListener('click', () => { closeMobileMenu(); openSettings(); });
+        document.getElementById('btn-settings').addEventListener('click', openSettings);
         document.getElementById('btn-settings-side').addEventListener('click', openSettings);
         document.getElementById('btn-close-settings').addEventListener('click', () => {
             settingsModal.classList.add('hidden');
@@ -1545,32 +1588,11 @@
             const next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
             localStorage.setItem(THEME_KEY, next);
             applyTheme(next);
+            closeMobileMenu();
         }
-        document.getElementById('btn-theme').addEventListener('click', () => { toggleTheme(); closeMobileMenu(); });
+        document.getElementById('btn-theme').addEventListener('click', toggleTheme);
         document.getElementById('btn-theme-side').addEventListener('click', toggleTheme);
         applyTheme(localStorage.getItem(THEME_KEY) || 'dark');
-
-        // Mobile Slide-Out Menu Drawer
-        const mobileMenuBackdrop = document.getElementById('mobile-menu-backdrop');
-        const mobileMenuDrawer = document.getElementById('mobile-menu-drawer');
-        function openMobileMenu() {
-            mobileMenuBackdrop.classList.remove('hidden');
-            requestAnimationFrame(() => {
-                mobileMenuBackdrop.classList.remove('opacity-0');
-                mobileMenuDrawer.classList.remove('translate-x-full');
-            });
-            if (window.lucide) lucide.createIcons();
-        }
-        function closeMobileMenu() {
-            mobileMenuBackdrop.classList.add('opacity-0');
-            mobileMenuDrawer.classList.add('translate-x-full');
-            setTimeout(() => mobileMenuBackdrop.classList.add('hidden'), 200);
-        }
-        document.getElementById('btn-mobile-menu').addEventListener('click', openMobileMenu);
-        document.getElementById('btn-close-mobile-menu').addEventListener('click', closeMobileMenu);
-        mobileMenuBackdrop.addEventListener('click', e => {
-            if (e.target === mobileMenuBackdrop) closeMobileMenu();
-        });
 
         document.getElementById('btn-agent-send').addEventListener('click', async () => {
             const key = document.getElementById('agent-api-key').value.trim();
@@ -1587,7 +1609,7 @@
                 const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ contents: [{ parts: [{ text: `Context (Coffee Machine Care App v${APP_VERSION} JSON): ${JSON.stringify(state)}\n\nQuestion: ${prompt}` }] }] })
+                    body: JSON.stringify({ contents: [{ parts: [{ text: `Context (Lelit Elizabeth PL92T tracker JSON): ${JSON.stringify(state)}\n\nQuestion: ${prompt}` }] }] })
                 });
                 const data = await res.json();
                 out.textContent = data?.candidates?.[0]?.content?.parts?.[0]?.text || 'No response received.';
