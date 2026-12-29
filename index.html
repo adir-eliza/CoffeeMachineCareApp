@@ -251,7 +251,7 @@
                             <span>•</span>
                             <span>Pace: <strong id="stat-pace" class="text-espresso-200">2/day</strong></span>
                             <span>•</span>
-                            <span>Reminder: <strong id="stat-reminder" class="text-espresso-200">20:00</strong></span>
+                            <span>Reminder: <strong id="stat-reminder" class="text-espresso-200">23:00</strong></span>
                         </div>
                     </div>
                     <div class="flex items-center gap-2">
@@ -759,10 +759,10 @@
         };
 
         const DEFAULT_TASKS = [
-            { id: 'daily_flush', title: 'Water Backflush & Steam Wand Purge', category: 'Daily / Shots', intervalDays: 1, intervalShots: 2, lastDone: '2026-12-25', lastDoneShots: 0 },
+            { id: 'daily_flush', title: 'Water Backflush & Steam Wand Purge', category: 'Weekly / Shots', intervalDays: 7, intervalShots: 10, lastDone: '2026-12-25', lastDoneShots: 0 },
             { id: 'water_tank_clean', title: 'Wash Water Tank & Aquaphor Jar with Soap', category: 'Biweekly', intervalDays: 14, intervalShots: 0, lastDone: '2026-12-13', lastDoneShots: 0 },
             { id: 'aquaphor_filter', title: 'Replace Aquaphor 200L Jar Filter', category: 'Water', intervalDays: 60, intervalShots: 0, lastDone: '2026-11-28', lastDoneShots: 0 },
-            { id: 'cafiza_backflush', title: 'Chemical Backflush (Cafiza)', category: 'Monthly / Shots', intervalDays: 30, intervalShots: 60, lastDone: '2026-12-20', lastDoneShots: 44 },
+            { id: 'cafiza_backflush', title: 'Chemical Backflush (Cafiza)', category: '1–2 Mo / Shots', intervalDays: 45, intervalShots: 100, lastDone: '2026-12-20', lastDoneShots: 44 },
             { id: 'steam_refresh', title: 'Refresh Steam Boiler Water', category: 'Monthly', intervalDays: 30, intervalShots: 0, lastDone: '2026-11-28', lastDoneShots: 0 },
             { id: 'resin_filter', title: 'Replace Lelit 35L Resin Filter', category: 'Water', intervalDays: 60, intervalShots: 0, lastDone: '2026-11-28', lastDoneShots: 0, upgradeTo70L: true },
             { id: 'group_gasket', title: 'Inspect / Replace Group Gasket', category: 'Yearly', intervalDays: 365, intervalShots: 0, lastDone: '2026-11-28', lastDoneShots: 0 }
@@ -814,7 +814,7 @@
                     if (!Array.isArray(parsed.beans)) parsed.beans = JSON.parse(JSON.stringify(DEFAULT_BEANS));
                     if (!Array.isArray(parsed.history)) parsed.history = [];
                     if (parsed.reminderEnabled === undefined) parsed.reminderEnabled = true;
-                    if (!parsed.reminderTime) parsed.reminderTime = '20:00';
+                    if (!parsed.reminderTime) parsed.reminderTime = '23:00';
                     if (parsed.waterLiters === undefined) parsed.waterLiters = 0;
                     if (parsed.waterRefills === undefined) parsed.waterRefills = 0;
                     if (parsed.lastRefillDate === undefined) parsed.lastRefillDate = '';
@@ -845,9 +845,16 @@
 
                     parsed.tasks = parsed.tasks.filter(t => t.id !== 'weekly_tray' && t.id !== 'biweekly_tank_rinse');
                     const flush = parsed.tasks.find(t => t.id === 'daily_flush');
-                    if (flush && !flush.intervalShots) {
-                        flush.category = 'Daily / Shots';
-                        flush.intervalShots = parsed.dailyCups || 2;
+                    if (flush) {
+                        flush.category = 'Weekly / Shots';
+                        flush.intervalDays = 7;
+                        flush.intervalShots = 10;
+                    }
+                    const cafiza = parsed.tasks.find(t => t.id === 'cafiza_backflush');
+                    if (cafiza) {
+                        cafiza.category = '1–2 Mo / Shots';
+                        cafiza.intervalDays = 45;
+                        cafiza.intervalShots = 100;
                     }
                     const resin = parsed.tasks.find(t => t.id === 'resin_filter');
                     if (resin) {
@@ -909,7 +916,7 @@
                 lastRefillDate: '',
                 waterNote: 'Aquaphor 200L jar + Lelit 35L resin filter',
                 reminderEnabled: true,
-                reminderTime: '20:00',
+                reminderTime: '23:00',
                 lastReminderDate: '',
                 tasks,
                 history: [{ title: 'Chemical Backflush (Cafiza)', date: cafizaDate, shots: cafizaShots }],
@@ -994,7 +1001,7 @@
             const currentHM = `${hh}:${mm}`;
             const todayISO = now.toISOString().slice(0, 10);
             const hasAlert = (state.todayShots === 0) || overdueCount > 0 || soonCount > 0;
-            const pastTime = currentHM >= (state.reminderTime || '20:00');
+            const pastTime = currentHM >= (state.reminderTime || '23:00');
 
             if (hasAlert && pastTime && state.lastReminderDate !== todayISO) {
                 const parts = [];
@@ -1177,7 +1184,7 @@
             }
             document.getElementById('stat-first-op').textContent = state.firstOperated || '2026-11-28';
             document.getElementById('stat-pace').textContent = `${state.dailyCups || 2}/day`;
-            document.getElementById('stat-reminder').textContent = state.reminderEnabled ? (state.reminderTime || '20:00') : 'Off';
+            document.getElementById('stat-reminder').textContent = state.reminderEnabled ? (state.reminderTime || '23:00') : 'Off';
             document.getElementById('stat-water').textContent = state.waterNote || 'Aquaphor 200L + Lelit 35L';
 
             // Water Refill Log UI (auto-counts daily even without manual refills)
@@ -1537,7 +1544,7 @@
             document.getElementById('setting-daily-cups').value = state.dailyCups || 2;
             document.getElementById('setting-water-note').value = state.waterNote || '';
             document.getElementById('setting-reminder-enabled').checked = state.reminderEnabled !== false;
-            document.getElementById('setting-reminder-time').value = state.reminderTime || '20:00';
+            document.getElementById('setting-reminder-time').value = state.reminderTime || '23:00';
             settingsModal.classList.remove('hidden');
             settingsModal.classList.add('flex');
         }
@@ -1560,7 +1567,7 @@
             state.dailyCups = parseInt(document.getElementById('setting-daily-cups').value, 10) || 2;
             state.waterNote = document.getElementById('setting-water-note').value.trim();
             state.reminderEnabled = document.getElementById('setting-reminder-enabled').checked;
-            state.reminderTime = document.getElementById('setting-reminder-time').value || '20:00';
+            state.reminderTime = document.getElementById('setting-reminder-time').value || '23:00';
             saveState();
             render();
             settingsModal.classList.add('hidden');
